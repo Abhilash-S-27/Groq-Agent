@@ -1,3 +1,5 @@
+Deployed link : https://groq-agent-5.onrender.com/
+
 # 🤖 Groq-Agent – AI Research Assistant
 
 An AI-powered research assistant built using **Python, Groq LLM and LangChain**. It helps users research topics, retrieve information from multiple sources, and generate structured research responses using intelligent tool calling.
